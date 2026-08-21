@@ -1,3 +1,5 @@
+
+
 # Flexslider 2 Rails Gem
 
 Flexslider 2 by Woo Themes - https://github.com/woothemes/FlexSlider
@@ -33,6 +35,8 @@ Or for the minified version
 And to your app/assets/stylesheets/application.css
 
     *= require flexslider.css
+
+The `flexslider-icon` font files are precompiled automatically.
 
 ## Documentation
 
